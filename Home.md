@@ -24,5 +24,5 @@ Welcome to the Project-MMO-2.0 wiki!
  - PMMO Custom Events
 
 # ALPHA RELEASE SUMMARIES
- - #1 (1/14/2022) Basic Experience and Configuration 
+1. (1/14/2022) Basic Experience and Configuration 
 
