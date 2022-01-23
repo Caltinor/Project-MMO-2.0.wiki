@@ -11,7 +11,7 @@ Here is what's new in this release:
 
 Perks ended up being the perfect way to handle breakspeed, which I will go into detail in the next section, and were subsequently implemented in this release.  Perks were summarily modified to use `EventType`s instead of their own `PerkTriggers` because there was identical overlap between them.  Therefore the redundancy was removed.  It is likely that a perk will exist for each event in the future.  The difference between perks and eventTriggers is that perks cannot cancel an event and have termination logic.  
 
-With that said, currently the two events of `BLOCK_BREAK`, `DISABLE_PERK` *(note name change)*, and `BREAK_SPEED` are functional, and all perks from the current release (jump_boost, speed, reach, etc) can technically be triggered by these events. 
+With that said, currently the three events of `BLOCK_BREAK`, `DISABLE_PERK` *(note name change)*, and `BREAK_SPEED` are functional, and all perks from the current release (jump_boost, speed, reach, etc) can technically be triggered by these events. 
 
 # 2. BreakSpeed Event Implemented
 Break speed triggers while a block is being broken but before the break event.  it is at this stage that tool requirements are checked.  A block check is also performed to allow cancellation of the dig action on blocks that cannot be broken.  
@@ -50,7 +50,7 @@ I got tired of using the command, so I implemented a *very basic* version of the
 Any setting that affects the client is now in the `pmmo-client` config.  This means that your gui settings are now the same no matter where you play!  no server overrides.  Also, if you use a mod like Configured, you can change your client settings this way and they will update instantly on your game.  Client settings have an auto-update element to them, so even if you edit the config in a text editor, forge will recognize this, and PMMO will pickup on the changes and apply them.
 
 ## new Skills.json
-well not really, all I did was unhardcode the colors.  As of right now, there are no hardcoded skills.  zero. nill. nada.  If you don't want a skill called mining, then you don't have to have it.  *PMMO will still ship with defaults, but you can override them.*  What this means is that if you do not specify a color in `skills.json` for a skill, it will be white.  *note that in this version I implemented it with integer colors, but want to replace it with hex in a later version.*  In `skills.json` every skill that you want to not be white should have an entry like
+well not really, all I did was unhardcode the colors.  As of right now, there are no hardcoded skills.  zero. nill. nada.  If you don't want a skill called mining, then you don't have to have it.  ***PMMO will still ship with defaults, but you can override them.***  What this means is that if you do not specify a color in `skills.json` for a skill, it will be white.  ***note that in this version I implemented it with integer colors, but want to replace it with hex in a later version.***  In `skills.json` every skill that you want to not be white should have an entry like
 ```json
 "skillname":{
   "color": 1337420
