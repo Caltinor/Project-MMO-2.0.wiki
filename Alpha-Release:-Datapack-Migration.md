@@ -18,6 +18,7 @@ As mentioned in the opening paragraph, datapacks are being used instead of json 
 onto the meat of the changes!
 
 ## Datapack structure
+pmmo's datapack path is `pmmo/*` where `*` is the folder name for the object type you are defining.  For example you will have different behavior for dirt as an item versus dirt as a block.  The below snippet shows all the different object folders in the datapack.
 ```
 data/namespace/pmmo/
   items/
@@ -26,37 +27,21 @@ data/namespace/pmmo/
   biomes/
   dimensions/
   players/
-  skills.json
-  perks.json
+  enchantments/
 ```
-now your files will simply be `dirt.json` and the folder you put them in holds the namespace for the mod for that item.
+when defining your configuration, each file represents an object in the type of the folder.  The name of the file should match the item's registry name exactly.  Registry names look like "namespace:path"(you may notice the folder structure uses "namespace" in a specific location.  the path is the item's unique name for that mod.  for example dirt in minecraft is "minecraft:dirt"  but if I had dirt in my own mod it would be "caltmod:dirt". So make sure you have a folder for each mod if not compartmentalizing.  Then only include file names for actual objects from that mod.  eg. `data/bop/pmmo/biomes/mangrove_forest.json`
 
 what follows is the format for each of the configs
 
-### Items, Blocks, and Entities
+# Items, Blocks, and Entities
 ```json
 {
-  "xp_values": {
-    "BLOCK_BREAK": {
-      "skill": 1,
-      "skill2": 2
-    },
-    "DEAL_MELEE_DAMAGE": { "combat": 15 }
-  },
-  "bonuses": {
-    "WORN": {
-      "skill": 0.5,
-      "skill2": 2.1
-    },
-    "HELD": {"skill": 1.5}
-  },
-  "requirements": {
-    "skill": 10,
-    "skill2": 15
-  },
-  "nbt_requirements": [
-    {"NBT logic entry":"see NBT Compat wiki for details"}
-  ],
+  "isTagFor":[],
+  "xp_values": {},
+  "bonuses": {},
+  "requirements": {},
+  "nbt_requirements": [],
+  "nbt_xp_values":[],
   "salvage": {
     "modid:name": {
       "baseChance": 0.25,
@@ -79,4 +64,29 @@ what follows is the format for each of the configs
   }
 }
 ```
-Note that every root key (eg. "xp_values", "salvage", etc) is optional.  For example if you are not using NBT for this item, there is no need to have a blank `"nbt_requirements": []`.  you can't salvage entities, so that section can be omitted.
+Note that every root key (eg. "xp_values", "salvage", etc) is optional.  For example if you are not using NBT for this item, there is no need to have a blank `"nbt_requirements": []`.  you can't salvage entities, so that section can be omitted.  Each Key will be explained below:
+
+**"isTagFor":[]**
+This optional key instructs the data loader to ignore the namespace/path relationship and instead apply the below settings to the members of this list.  So if you wanted to emulate the stone tag, you could write `"isTagFor":["minecraft:stone","minecraft:andesite","minecraft:granite","minecraft:diorite"]`.
+This also means that you name the file whatever you want, since the filename won't be used as the path for this file.  eg. `mySpeicalConfigForStone.json`
+
+**"xp_values":{}**
+this optional key defines what XP to award the player for certain action.  eg. "CRAFT" for items tells pmmo how much xp, in what skill(s), you want to award when this item is crafted.  All available actions are listed [here](https://github.com/Caltinor/Project-MMO-2.0/blob/main/src/main/java/harmonised/pmmo/api/enums/EventType.java).  Note that not all actions apply to all object types.  You can't kill an item, or craft a block.  Also note that in this release, not all events actually have an effect in-game (crafting being one of them).  an example of this section might look like 
+```json
+"xp_values": {
+  "CRAFT": {"crafting": 10},
+  "ENCHANT": {"magic": 15},
+  "SMELT": {"smithing": 30}
+}
+```
+This format consolidated all of the `xp_value_*.json` files.
+
+**"requirements":{}**
+this optional key defines what skills are required to perform an action.  the structure is the same as xp_values above, but uses (these)[https://github.com/Caltinor/Project-MMO-2.0/blob/main/src/main/java/harmonised/pmmo/api/enums/ReqType.java] values as keys.  an example might look like 
+```json
+"requirements": {
+  "TOOL": {"mining": 10},
+  "WEAPON": {"combat": 0},
+  "USE": {"smithing": 30}
+}
+```
