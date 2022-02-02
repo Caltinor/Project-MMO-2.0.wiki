@@ -40,28 +40,9 @@ what follows is the format for each of the configs
   "xp_values": {},
   "bonuses": {},
   "requirements": {},
-  "nbt_requirements": [],
-  "nbt_xp_values":[],
-  "salvage": {
-    "modid:name": {
-      "baseChance": 0.25,
-      "chancePerLevel": {
-        "skill": 0.01,
-        "otherskill": 0.25
-      },
-      "levelReq": {
-        "skill": 30
-      }
-      "maxChance": 1.0,
-      "xpPerItem": {
-        "skill": 10
-      },
-      "salvageMax": 1
-    },
-    "modid:othername": {
-      "salvage":"data"
-    }
-  }
+  "nbt_requirements": {},
+  "nbt_xp_values":{},
+  "salvage": {}
 }
 ```
 Note that every root key (eg. "xp_values", "salvage", etc) is optional.  For example if you are not using NBT for this item, there is no need to have a blank `"nbt_requirements": []`.  you can't salvage entities, so that section can be omitted.  Each Key will be explained below:
@@ -89,4 +70,41 @@ this optional key defines what skills are required to perform an action.  the st
   "WEAPON": {"combat": 0},
   "USE": {"smithing": 30}
 }
+```
+
+**"bonuses":{}**
+this optional key defines how much xp should be modified when this object is applicable.  valid values can be found (here)[https://github.com/Caltinor/Project-MMO-2.0/blob/main/src/main/java/harmonised/pmmo/config/readers/ModifierDataType.java].  This is one of the only configs that uses decimal values.  note that this is a raw multiplier of xp.  so `1.0` does nothing.  `1.1` is a 10% bonus and `0.75` is a 25% penalty.
+```json
+"bonuses": {
+  "WORN": {
+    "mining": 1.15,
+    "combat": 0.8
+  },
+  "HELD": {"combat": 3.5}
+}
+```
+
+**"nbt_requirements":{} and "nbt_xp_vales":{}** are not implemented yet.  They will use the `EventType` and `ReqType` keys like their non-nbt counterparts, but will use an array of logic tiers which you can get a glimpse of from the addon which it is derived (WIKI)[https://github.com/Caltinor/PMMO-and-NBT-Compat/wiki]
+
+**"salvage":{}**
+this optional tag only applies to items, but determines whether an item can be salvaged, and what the behavior is.  example format
+```json
+"salvage": {
+    "modid:item": {
+      "baseChance": 0.25,
+      "chancePerLevel": {
+        "skill": 0.01,
+        "otherskill": 0.25
+      },
+      "levelReq": {
+        "skill": 30
+      }
+      "maxChance": 1.0,
+      "xpPerItem": {
+        "skill": 10
+      },
+      "salvageMax": 1
+    },
+    "modid:othername": {}
+  }
 ```
