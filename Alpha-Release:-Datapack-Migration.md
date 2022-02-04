@@ -86,7 +86,7 @@ this optional key defines how much xp should be modified when this object is app
 }
 ```
 
-**"nbt_requirements":{} and "nbt_xp_vales":{}** are not implemented yet.  They will use the `EventType` and `ReqType` keys like their non-nbt counterparts, but will use an array of logic tiers which you can get a glimpse of from the addon which it is derived (WIKI)[https://github.com/Caltinor/PMMO-and-NBT-Compat/wiki]
+**"nbt_requirements":{} and "nbt_xp_vales":{}** are not implemented yet.  They will use the `EventType` and `ReqType` keys like their non-nbt counterparts, but will use an array of logic tiers which you can get a glimpse of from the addon which it is derived [WIKI](https://github.com/Caltinor/PMMO-and-NBT-Compat/wiki)
 
 **"salvage":{}**
 this optional tag only applies to items, but determines whether an item can be salvaged, and what the behavior is.  example format
