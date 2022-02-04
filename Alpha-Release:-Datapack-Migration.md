@@ -234,7 +234,7 @@ It's a very early implementation that just shows the stats for the item.  This w
  - Trimmed the enums for `ReqType` and `ModifierDataType` to remove the redundant prefixes of `REQ_` and `BONUS_` respectively.
 
 # Testing Notes
-If you have never used a datapack before they are simple.  it's one folder and a file.  The file is a `pack.mcmeta` which you can get a copy of (here)[https://github.com/Caltinor/Project-MMO-2.0/blob/main/src/main/resources/pack.mcmeta].  Next you need a folder called "data". If you take these two objects and save them as a zip file, you have created a datapack.  The next part is to fill your data folder with useful things.
+If you have never used a datapack before they are simple.  it's one folder and a file.  The file is a `pack.mcmeta` which you can get a copy of [here](https://github.com/Caltinor/Project-MMO-2.0/blob/main/src/main/resources/pack.mcmeta).  Next you need a folder called "data". If you take these two objects and save them as a zip file, you have created a datapack.  The next part is to fill your data folder with useful things.
 
 Under the data folder you must create folders for the namespaces you are interested in.  For example if you want to override vanilla recipes, you need a folder under data called "minecraft".  If you want to do the same for Mekanism, you make a folder called "mekanism".  Pmmo is "pmmo".  the End Remastered mod is "endrem".  you get the point.  
 
