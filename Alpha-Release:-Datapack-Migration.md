@@ -65,7 +65,7 @@ this optional key defines what XP to award the player for certain action.  eg. "
 This format consolidated all of the `xp_value_*.json` files.
 
 **"requirements":{}**
-this optional key defines what skills are required to perform an action.  the structure is the same as xp_values above, but uses (these)[https://github.com/Caltinor/Project-MMO-2.0/blob/main/src/main/java/harmonised/pmmo/api/enums/ReqType.java] values as keys.  an example might look like 
+this optional key defines what skills are required to perform an action.  the structure is the same as xp_values above, but uses [these](https://github.com/Caltinor/Project-MMO-2.0/blob/main/src/main/java/harmonised/pmmo/api/enums/ReqType.java) values as keys.  an example might look like 
 ```json
 "requirements": {
   "TOOL": {"mining": 10},
@@ -75,7 +75,7 @@ this optional key defines what skills are required to perform an action.  the st
 ```
 
 **"bonuses":{}**
-this optional key defines how much xp should be modified when this object is applicable.  valid values can be found (here)[https://github.com/Caltinor/Project-MMO-2.0/blob/main/src/main/java/harmonised/pmmo/config/readers/ModifierDataType.java].  This is one of the only configs that uses decimal values.  note that this is a raw multiplier of xp.  so `1.0` does nothing.  `1.1` is a 10% bonus and `0.75` is a 25% penalty.
+this optional key defines how much xp should be modified when this object is applicable.  valid values can be found [here](https://github.com/Caltinor/Project-MMO-2.0/blob/main/src/main/java/harmonised/pmmo/config/readers/ModifierDataType.java).  This is one of the only configs that uses decimal values.  note that this is a raw multiplier of xp.  so `1.0` does nothing.  `1.1` is a 10% bonus and `0.75` is a 25% penalty.
 ```json
 "bonuses": {
   "WORN": {
