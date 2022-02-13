@@ -28,4 +28,5 @@ Welcome to the Project-MMO-2.0 wiki!
 2. (1/23/2022) [BreakSpeed and Initial Perks Implementation](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Break-Speed-and-Initial-Perks-Implementation)
 3. (2/04/2022) [Datapack Migration](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Datapack-Migration)
 4. (2/11/2022) [Backend Reinforcing](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Backend-Reinforcing)
+5. (2/13/2022) [Damage Events](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Damage-Events)
 
