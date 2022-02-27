@@ -30,3 +30,4 @@ Welcome to the Project-MMO-2.0 wiki!
 4. (2/11/2022) [Backend Reinforcing](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Backend-Reinforcing)
 5. (2/13/2022) [Damage Events](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Damage-Events)
 6. (2/19/2022) [EntityInteract and Jump Events plus Perk Sidedness](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-EntityInteract-Event,-Jump-Events,-and-Sided-Perks)
+7. (2/27/2022) [Commands, More Events, Config Overhauls, and Tweaks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Commands,-More-Events,-Config-Overhauls,-and-Tweaks)
