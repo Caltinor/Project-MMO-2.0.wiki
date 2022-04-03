@@ -32,3 +32,4 @@ Welcome to the Project-MMO-2.0 wiki!
 6. (2/19/2022) [EntityInteract and Jump Events plus Perk Sidedness](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-EntityInteract-Event,-Jump-Events,-and-Sided-Perks)
 7. (2/27/2022) [Commands, More Events, Config Overhauls, and Tweaks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Commands,-More-Events,-Config-Overhauls,-and-Tweaks)
 8. (3/25/2022) [Loot, MOAR Events!, and Tweaks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Loot-Predicates,-The-Last-Events-before-Mixins,-and-Tweaks)
+9. (4/3/2022) [Last Events, Mob Scaling, Salvaging, Parties, and penalties and bonuses](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Last-of-the-Events,-Mob-Scaling,-Salvaging,-Parties,-penalties-bonuses)
