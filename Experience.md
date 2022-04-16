@@ -6,3 +6,5 @@ There are many events that can be used to award experience to players.  You can 
 There are also many ways to lock content behind levels.  You can read about those in [Gameplay Gating](https://github.com/Caltinor/Project-MMO-2.0/wiki).
 
 You may also want to familiarize yourself with how skills work.  Since skills are the unique way that experience is stored, this can help in understanding how best to use them in award events and gameplay gating: [Skills](https://github.com/Caltinor/Project-MMO-2.0/wiki).
+
+# [Back to Home](https://github.com/Caltinor/Project-MMO-2.0/wiki)
