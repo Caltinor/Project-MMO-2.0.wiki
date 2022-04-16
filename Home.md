@@ -8,6 +8,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - Gameplay Gating
    - Perks
  - Configuration
+   - Config Files
    - Items
    - Blocks
    - Entities
