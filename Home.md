@@ -7,6 +7,14 @@ Welcome to the Project-MMO-2.0 wiki!
    - Skills
    - Gameplay Gating
    - Perks
+ - Configuration
+   - Items
+   - Blocks
+   - Entities
+   - Dimensions
+   - Biomes
+   - Enchantments
+   - Players
  - Supplementary Features
    - Anti-Cheese
    - AutoValues
