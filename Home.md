@@ -33,3 +33,4 @@ Welcome to the Project-MMO-2.0 wiki!
 7. (2/27/2022) [Commands, More Events, Config Overhauls, and Tweaks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Commands,-More-Events,-Config-Overhauls,-and-Tweaks)
 8. (3/25/2022) [Loot, MOAR Events!, and Tweaks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Loot-Predicates,-The-Last-Events-before-Mixins,-and-Tweaks)
 9. (4/03/2022) [Last Events, Mob Scaling, Salvaging, Parties, and penalties and bonuses](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Last-of-the-Events,-Mob-Scaling,-Salvaging,-Parties,-penalties-bonuses)
+10. (4/15/2022) [Vein-Mining, PistonHandler, and Bugfixing](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Vein-Mining,-PistonHandler,-and-Bugfixing)
