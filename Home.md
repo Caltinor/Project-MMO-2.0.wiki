@@ -2,7 +2,7 @@ Welcome to the Project-MMO-2.0 wiki!
 
 # PMMO Features
 ## core
- - Experience
+ - [Experience](https://github.com/Caltinor/Project-MMO-2.0/wiki/Experience)
    - Award Events
    - Skills
    - Gameplay Gating
