@@ -17,7 +17,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - Enchantments
    - Players
  - Supplementary Features
-   - Anti-Cheese
+   - [Anti-Cheese](https://github.com/Caltinor/Project-MMO-2.0/wiki/Anti-Cheese)
    - AutoValues
    - Fireworks
    - Loot Predicates
