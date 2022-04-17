@@ -1,7 +1,7 @@
 Welcome to the Project-MMO-2.0 wiki!
 
 # PMMO Features
-## core
+## Core
  - [Experience](https://github.com/Caltinor/Project-MMO-2.0/wiki/Experience)
    - [Award Events](https://github.com/Caltinor/Project-MMO-2.0/wiki/Award-Events)
    - Skills
