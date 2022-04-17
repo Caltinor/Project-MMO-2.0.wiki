@@ -1,7 +1,7 @@
 Award Events are all the different gameplay actions that PMMO watches for and provides XP to the player for.  In all cases, the xp awarded is based on the configuration of the item/block/entity relevant to that event.  Below are all of the events in PMMO.
 
 ## Event Configuration 
-Event names are used to both define when XP is awarded but also may be gated by requirements.  For more information on requirements, see HERE.  For this page they are just listed for information. for the below list it will be the name of the requirement followed by which of item/block/entity is being checked.
+Event names are used to both define when XP is awarded but also may be gated by requirements.  For more information on requirements, see HERE.  For this page they are just listed for information. The below list will provide the name of the requirement followed by which of item/block/entity is being checked.
 
 - **ANVIL_REPAIR:** When an Item is repaired in an anvil
   - **Requirements:** None
@@ -112,31 +112,85 @@ Event names are used to both define when XP is awarded but also may be gated by 
   - **Xp Awarded:** from item config
 
 - **SMELT:** when an item is smelted
-  - **Requirements:** None
+  - **Requirements:** the player who placed the furnace gets the experience
   - **Xp Awarded:** from the ingredient item config
 
-GROW
-HEALTH_CHANGE
-JUMP
-SPRINT_JUMP
-CROUCH_JUMP
-WORLD_CONNECT
-WORLD_DISCONNECT
-HIT_BLOCK
-ACTIVATE_BLOCK
-ACTIVATE_ITEM
-ENTITY
-RESPAWN
-RIDING
-SHIELD_BLOCK
-SKILL_UP
-SLEEP
-SPRINTING
-SUBMERGED
-SWIMMING
-DIVING
-SURFACING
-SWIM_SPRINTING
-TAMING
-VEIN_MINE
-DISABLE_PERK
+- **GROW:** when a crop's age increases by one
+  - **Requirements:** the player who placed the crop gets the experience
+  - **Xp Awarded:** from block config
+
+- **HEALTH_CHANGE:** when the players health increases or decreases
+  - **Requirements:** None
+  - **Xp Awarded:** from ServerConfig
+
+- **JUMP:** when the player performs a regular jump.
+  - **Requirements:** None
+  - **Xp Awarded:** from ServerConfig
+
+- **SPRINT_JUMP:** when the player performs a regular jump while sprinting.
+  - **Requirements:** None
+  - **Xp Awarded:** from ServerConfig
+
+- **CROUCH_JUMP:** when the player performs a regular jump from a crouch.
+  - **Requirements:** None
+  - **Xp Awarded:** from ServerConfig
+
+- **HIT_BLOCK:** occurs when a player hits the block.  This works similarly to the breakspeed event except that you cannot modify the break speed and also captures creative mode player breaks before they happen.
+  - **Requirements:** `INTERACT`(block) and `INTERACT`(item)
+  - **Xp Awarded:** from block config
+
+- **ACTIVATE_BLOCK:** occurs when a block is interacted with to activate such as pushing a button of flipping a lever.
+  - **Requirements:** `INTERACT`(block) and `INTERACT`(item)
+  - **Xp Awarded:** from block config
+
+- **ACTIVATE_ITEM:** occurs when an item is right-clicked (or activated).  This can be used to deny food eating.
+  - **Requirements:** `INTERACT`(item)
+  - **Xp Awarded:** from item config
+
+- **ENTITY:** experience for interacting with an entity, such as shearing a sheep, or talking to a villager
+  - **Requirements:** `ENTITY_INTERACT`(entity)
+  - **Xp Awarded:** from entity config
+
+- **RESPAWN:** not used for XP but is used for Perks.
+
+- **RIDING:** while riding in any vehicle (horses, boats, minecarts, etc) earn xp every 10 ticks for the entity you are riding
+  - **Requirements:** None (though you can gate mounting the entity with an interact check)
+  - **Xp Awarded:** from entity config
+
+- **SHIELD_BLOCK:** earn xp when damage is successfully blocked by your shield
+  - **Requirements:** `WEAPON`(item)
+  - **Xp Awarded:** from shield item config
+
+- **SKILL_UP:** whenever a player's level increases.  this is not used to award XP but is used by Perks.
+
+- **SLEEP:** when a sleep cycle successfully completes and changes the night to day.  is only used by Perks.
+
+- **SPRINTING:** xp earned every 10 ticks while sprinting
+  - **Requirements:** None
+  - **Xp Awarded:** from ServerConfig
+
+= **SUBMERGED:** xp earned every 10 ticks while underwater but not sinking or surfacing and proportionate to your travel speed
+  - **Requirements:** None
+  - **Xp Awarded:** from ServerConfig
+
+- **SWIMMING:** xp earned every 10 ticks while swimming above water and proportionate to your travel speed
+  - **Requirements:** None
+  - **Xp Awarded:** from ServerConfig
+
+- **DIVING:** xp earned every 10 ticks while submerged and sinking deeper. experience is proportionate to travel speed.
+  - **Requirements:** None
+  - **Xp Awarded:** from ServerConfig
+
+- **SURFACING:** xp earned every 10 ticks while submerged but rising to the surface. experience is proportionate to travel speed.
+  - **Requirements:** None
+  - **Xp Awarded:** from ServerConfig
+
+- **SWIM_SPRINTING:** xp earned every 10 ticks while submerged and swimming at a sprint. experience is proportionate to travel speed.
+  - **Requirements:** None
+  - **Xp Awarded:** from ServerConfig
+
+- **TAMING:** awarded for successfully taming an animal.
+  - **Requirements:** `TAME`(entity)
+  - **Xp Awarded:** from entity config
+
+- **DISABLE_PERK:** used by the perk system to revert effects such as modifiers.
