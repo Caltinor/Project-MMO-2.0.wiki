@@ -21,7 +21,7 @@ WIP
 WIP
 
 ### Cancellable Events
-Any event which has the ability to be cancelled can be done so from an event Trigger.  To notify PMMO that you would like to cancel the event, add an element that uses `APIUtils.IS_CANCELLED` as a key in your output CommpoundTag.  Not that PMMO is not looking for a value, only the existence of the key.  do not pass `"is_cancelled":false` back to PMMO, it will be treated as true.  there are also `DENY_ITEM_USE` and `DENY_BLOCK_USE` which are used in the player interact events and allow you to specifically cancel an aspect of the interaction, but not the entire event.  These work the same as the event cancellation in that only the presence of the key matters.
+Any event which has the ability to be cancelled can be done so from an event Trigger.  To notify PMMO that you would like to cancel the event, add an element that uses `APIUtils.IS_CANCELLED` as a key in your output CompoundTag.  Not that PMMO is not looking for a value, only the existence of the key.  do not pass `"is_cancelled":false` back to PMMO, it will be treated as true.  there are also `DENY_ITEM_USE` and `DENY_BLOCK_USE` which are used in the player interact events and allow you to specifically cancel an aspect of the interaction, but not the entire event.  These work the same as the event cancellation in that only the presence of the key matters.
 
 ### Modifying XP Awards
 See page on topic
