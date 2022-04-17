@@ -30,7 +30,7 @@ Welcome to the Project-MMO-2.0 wiki!
  - Requirement Overrides
  - Award Event Manipulation
  - Perks
- - PMMO Custom Events
+ - [PMMO Custom Events](https://github.com/Caltinor/Project-MMO-2.0/wiki/PMMO-Event-Trigger-System)
 
 # ALPHA RELEASE SUMMARIES
 1. (1/14/2022) [Basic Experience and Configuration](https://github.com/Caltinor/Project-MMO-2.0/wiki/Alpha-Release:-Basic-Experience-and-Configuration)
