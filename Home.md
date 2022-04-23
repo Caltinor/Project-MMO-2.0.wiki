@@ -29,7 +29,7 @@ Welcome to the Project-MMO-2.0 wiki!
 ## API
  - Requirement Overrides
  - Award Event Manipulation
- - Perks
+ - [Perks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Perks-(API))
  - [PMMO Custom Events](https://github.com/Caltinor/Project-MMO-2.0/wiki/PMMO-Event-Trigger-System)
 
 # ALPHA RELEASE SUMMARIES
