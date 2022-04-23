@@ -5,6 +5,7 @@ At its core, a perk is just a `org.apache.commons.lang3.function.TriFunction` th
 - A `net.minecraft.world.entity.player.Player` for which the perk applies
 - A `net.minecraft.nbt.CompoundTag` of data inputs that certain events provide including the settings from the player's config
 - An `Integer` of the player's current level in the skill specified by the config.
+
 and returns:
 - A `CompoundTag` of output data that certain events can use. 
 A simplified example would be 
