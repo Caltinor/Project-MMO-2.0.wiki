@@ -19,7 +19,7 @@ public static final TriFunction<Player, CompoundTag, Integer, CompoundTag> EXAMP
 in order for players to be able to use your perk in their configurations, you need to register your perk during `FMLCommonSetupEvent` using `harmonised.pmmo.api.APIUtils.registerPerk`.  There are four parameters to this registration:
 - `ResourceLocation` a unique identifier for your perk.  This will be used by players to reference your perk.  eg "pmmo:jump_boost"
 - `onExecute` a perk implementation that fires in most cases
-- `onTerminate` a perk implementation called when the onExecute condition is no longer valid (see event spec) and in the DISABLE_PERK event as a means to undo changes made by perks such as attribute modifications.
+- `onTerminate` a perk implementation called when the onExecute condition is no longer valid (see [event spec](https://github.com/Caltinor/Project-MMO-2.0/wiki/Perks-(API)#event-reference)) and in the DISABLE_PERK event as a means to undo changes made by perks such as attribute modifications.
 - `LogicalSide` whether this should fire on the client or the server.  if it needs to fire on both, register twice, but be aware it will fire two separate times. a good example of a dual sided perk is the [pmmo jump perk](https://github.com/Caltinor/Project-MMO-2.0/blob/99962666e0e9777c3aef3b28a3cc929503241916/src/main/java/harmonised/pmmo/core/perks/FeaturePerks.java#L138-L158) which does different things on each side, but both are needed for the perk to behave correctly.
 
 ## Technical Notes
