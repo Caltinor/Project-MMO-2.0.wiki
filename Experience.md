@@ -2,9 +2,9 @@ All of Project MMO revolves around experience.  You gain experience through acti
 
 Suppose breaking a stone block awards the player 1 experience in mining.  If they break 10 stone blocks, they will have 10 experience.  Now suppose that a stone pickaxe requires level 2 in mining to use.  if level two requires 20 experience, then we will have to break 10 more stone to be able to use a stone pickaxe.  
 
-There are many events that can be used to award experience to players.  You can read more about them in [Award Events](https://github.com/Caltinor/Project-MMO-2.0/wiki).
+There are many events that can be used to award experience to players.  You can read more about them in [Award Events](https://github.com/Caltinor/Project-MMO-2.0/wiki/Award-Events).
 There are also many ways to lock content behind levels.  You can read about those in [Gameplay Gating](https://github.com/Caltinor/Project-MMO-2.0/wiki).
 
-You may also want to familiarize yourself with how skills work.  Since skills are the unique way that experience is stored, this can help in understanding how best to use them in award events and gameplay gating: [Skills](https://github.com/Caltinor/Project-MMO-2.0/wiki).
+You may also want to familiarize yourself with how skills work.  Since skills are the unique way that experience is stored, this can help in understanding how best to use them in award events and gameplay gating: [Skills](https://github.com/Caltinor/Project-MMO-2.0/wiki/Skills).
 
 # [Back to Home](https://github.com/Caltinor/Project-MMO-2.0/wiki)
