@@ -6,7 +6,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - [Award Events](https://github.com/Caltinor/Project-MMO-2.0/wiki/Award-Events)
    - [Skills](https://github.com/Caltinor/Project-MMO-2.0/wiki/Skills)
    - Gameplay Gating
-   - Perks
+   - [Perks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Perks)
  - Configuration
    - Config Files
    - Items
