@@ -1,7 +1,7 @@
 Award Events are all the different gameplay actions that PMMO watches for and provides XP to the player for.  In all cases, the xp awarded is based on the configuration of the item/block/entity relevant to that event.  Below are all of the events in PMMO.
 
 ## Event Configuration 
-Event names are used to both define when XP is awarded but also may be gated by requirements.  For more information on requirements, see HERE.  For this page they are just listed for information. The below list will provide the name of the requirement followed by which of item/block/entity is being checked.
+Event names are used to both define when XP is awarded but also may be gated by requirements.  For more information on requirements, see [HERE](https://github.com/Caltinor/Project-MMO-2.0/wiki/Gameplay-Gating).  For this page they are just listed for information. The below list will provide the name of the requirement followed by which of item/block/entity is being checked.
 
 - **ANVIL_REPAIR:** When an Item is repaired in an anvil
   - **Requirements:** None
