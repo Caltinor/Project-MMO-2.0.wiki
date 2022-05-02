@@ -20,7 +20,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - [Anti-Cheese](https://github.com/Caltinor/Project-MMO-2.0/wiki/Anti-Cheese)
    - AutoValues
    - Fireworks
-   - Loot Predicates
+   - [Loot Predicates](https://github.com/Caltinor/Project-MMO-2.0/wiki/Loot-Predicates)
    - Mob Scaling
    - Parties
    - Penalties
