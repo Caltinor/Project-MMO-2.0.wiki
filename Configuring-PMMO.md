@@ -1,0 +1,30 @@
+Project MMO has two types of configuration files: configs (`.toml`) and data (datapack jsons)
+
+## Datapacks and JSONS
+Project MMO used to have a folder `config/pmmo/` that contained many json files that could be used to configure PMMO.  Many of the changes in the rework made that impractical and a move was made to shift everything into datapacks.  Below are links to the specific configuration page for each datapack-able element
+- Items
+- Blocks
+- Entities
+- Dimensions
+- [Enchantments](https://github.com/Caltinor/Project-MMO-2.0/wiki/Enchantments)
+- Biomes
+- Players
+
+## Config .Toml files
+Forge provides three different types of config files: CLIENT, COMMON, and SERVER.  Project MMO uses all 3 and in the case of SERVER configs, multiple.
+
+### CLIENT Config
+There is one client config located in your minecraft directory at `/config/pmmo-client.toml`.  This config allows you to change settings related to visuals that only affect your game.  For example you can change where the skill list appears on screen.  This change will only happen on your game and not others.  
+
+### COMMON Config
+The common config is used by both the server and the player but not at the same time and is located in your minecraft directory at `/config/pmmo-common.toml`.  Your settings in the common config will still only apply to your instance of the game and the server's its own.  Currently the only feature in the common config is the logging system "Ms. Loggy".  Changes made here affect how your side of the game logs pmmo in your log files.
+
+### SERVER Configs
+There are five server configs which are located in your minecraft directory at `/saves/<worldname>/serverconfig/<configname>.toml`.  If you are on a dedicated server they are located at `/<worldname>/serverconfig/<configname>.toml`.  Each config will be explained in more detail HERE, but the five configs are:
+- pmmo-server.toml which contains general settings such as defaults for xp and reqs as well as certain enabling/disabling settings
+- pmmo-Skills.toml which is where skill colors and settings are defined
+- pmmo-Perks.toml which is where perks are configured
+- pmmo-Globals.toml which is where NBT globals are defined
+- pmmo-AutoValues.toml which contains all the settings for autovalues
+
+*Note that server configs are unique to the world they are nested under.  If you want your configs to carry over between worlds, be sure to make a copy of your config and place it in the `/defaultconfigs/` folder.  This is a Forge folder that copies server configs over to new worlds when they are created.*
