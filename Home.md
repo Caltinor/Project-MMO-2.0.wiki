@@ -7,7 +7,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - [Skills](https://github.com/Caltinor/Project-MMO-2.0/wiki/Skills)
    - [Gameplay Gating](https://github.com/Caltinor/Project-MMO-2.0/wiki/Gameplay-Gating)
    - [Perks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Perks)
- - Configuration
+ - [Configuration](https://github.com/Caltinor/Project-MMO-2.0/wiki/Configuring-PMMO)
    - Config Files
    - Items
    - Blocks
