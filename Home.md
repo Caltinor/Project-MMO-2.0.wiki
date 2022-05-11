@@ -12,7 +12,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - Items
    - Blocks
    - Entities
-   - Dimensions
+   - [Dimensions](https://github.com/Caltinor/Project-MMO-2.0/wiki/Dimensions)
    - Biomes
    - [Enchantments](https://github.com/Caltinor/Project-MMO-2.0/wiki/Enchantments)
    - Players
