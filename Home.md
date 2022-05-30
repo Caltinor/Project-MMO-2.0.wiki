@@ -8,7 +8,6 @@ Welcome to the Project-MMO-2.0 wiki!
    - [Gameplay Gating](https://github.com/Caltinor/Project-MMO-2.0/wiki/Gameplay-Gating)
    - [Perks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Perks)
  - [Configuration](https://github.com/Caltinor/Project-MMO-2.0/wiki/Configuring-PMMO)
-   - Config Files
    - Items
    - Blocks
    - Entities
