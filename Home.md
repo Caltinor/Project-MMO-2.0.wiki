@@ -25,7 +25,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - [Salvaging](https://github.com/Caltinor/Project-MMO-2.0/wiki/Salvaging)
    - [Vein Mining](https://github.com/Caltinor/Project-MMO-2.0/wiki/Vein-Mining)
 ## API
- - Requirement and Xp Gain Overrides
+ - [Requirement, Xp Gain, and Bonus Overrides](https://github.com/Caltinor/Project-MMO-2.0/wiki/Requirement,-Xp-Gain,-and-Bonus-Overrides)
  - [Perks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Perks-(API))
  - [PMMO Custom Events](https://github.com/Caltinor/Project-MMO-2.0/wiki/PMMO-Event-Trigger-System)
 
