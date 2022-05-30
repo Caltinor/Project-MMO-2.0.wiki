@@ -22,7 +22,6 @@ Welcome to the Project-MMO-2.0 wiki!
    - [Loot Predicates](https://github.com/Caltinor/Project-MMO-2.0/wiki/Loot-Predicates)
    - Mob Scaling
    - Parties
-   - Penalties
    - [Salvaging](https://github.com/Caltinor/Project-MMO-2.0/wiki/Salvaging)
    - [Vein Mining](https://github.com/Caltinor/Project-MMO-2.0/wiki/Vein-Mining)
 ## API
