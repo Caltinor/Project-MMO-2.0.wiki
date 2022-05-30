@@ -24,7 +24,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - Parties
    - Penalties
    - Salvaging
-   - Vein Mining
+   - [Vein Mining](https://github.com/Caltinor/Project-MMO-2.0/wiki/Vein-Mining)
 ## API
  - Requirement Overrides
  - Award Event Manipulation
