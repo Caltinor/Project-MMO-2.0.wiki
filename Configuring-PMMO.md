@@ -5,10 +5,10 @@ Project MMO used to have a folder `config/pmmo/` that contained many json files 
 - Items
 - Blocks
 - Entities
-- Dimensions
+- [Dimensions](https://github.com/Caltinor/Project-MMO-2.0/wiki/Dimensions)
 - [Enchantments](https://github.com/Caltinor/Project-MMO-2.0/wiki/Enchantments)
-- Biomes
-- Players
+- [Biomes](https://github.com/Caltinor/Project-MMO-2.0/wiki/Biomes)
+- [Players](https://github.com/Caltinor/Project-MMO-2.0/wiki/Players)
 
 ## Config .Toml files
 Forge provides three different types of config files: CLIENT, COMMON, and SERVER.  Project MMO uses all 3 and in the case of SERVER configs, multiple.
