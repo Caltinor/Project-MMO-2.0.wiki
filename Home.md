@@ -23,7 +23,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - Mob Scaling
    - Parties
    - Penalties
-   - Salvaging
+   - [Salvaging](https://github.com/Caltinor/Project-MMO-2.0/wiki/Salvaging)
    - [Vein Mining](https://github.com/Caltinor/Project-MMO-2.0/wiki/Vein-Mining)
 ## API
  - Requirement Overrides
