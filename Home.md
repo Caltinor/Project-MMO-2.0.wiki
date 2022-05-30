@@ -27,7 +27,6 @@ Welcome to the Project-MMO-2.0 wiki!
    - [Vein Mining](https://github.com/Caltinor/Project-MMO-2.0/wiki/Vein-Mining)
 ## API
  - Requirement Overrides
- - Event Manipulation
  - [Perks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Perks-(API))
  - [PMMO Custom Events](https://github.com/Caltinor/Project-MMO-2.0/wiki/PMMO-Event-Trigger-System)
 
