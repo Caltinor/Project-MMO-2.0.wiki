@@ -18,7 +18,7 @@ Welcome to the Project-MMO-2.0 wiki!
  - Supplementary Features
    - [Anti-Cheese](https://github.com/Caltinor/Project-MMO-2.0/wiki/Anti-Cheese)
    - AutoValues
-   - Fireworks
+   - [Fireworks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Fireworks)
    - [Loot Predicates](https://github.com/Caltinor/Project-MMO-2.0/wiki/Loot-Predicates)
    - [Mob Scaling](https://github.com/Caltinor/Project-MMO-2.0/wiki/Mob-Scaling)
    - [Parties](https://github.com/Caltinor/Project-MMO-2.0/wiki/Parties)
