@@ -119,6 +119,24 @@ A negative effect is applied when the player holds/wears an item but does not me
 In this example the player will get a continuous slowness 1 and mining fatigue 2 while they hold this item without meeting it's requirement.
 
 ## "salvage":{}
+Salvage allows you to define what this item can salvage into if anything.  Salvaging has two parts: the output items and their salvage chance info.  To start simple, we are going to list all the items we want to return.  for this example let's assume this is an enchanting table.
+```json
+"salvage": {
+  "minecraft:obsidian": {},
+  "minecraft:diamond": {},
+  "minecraft:book": {}
+}
+```
+Before we get into the specific salvage settings, we can see that this item has values for each of the component items, but we don't have to just use recipe items.  I could also put something like a nether_star as an output.  What items salvage into is completely up to you.  Perhaps you think that salvaging a stone pickaxe should give regular stone instead of cobblestone.  That's up to you.
 
+Next we have to define our salvage criteria for each item.  Unlike other settings, all of these settings are mandatory though you may leave some of them empty.  I will give examples of each.  Here is each of the fields needed to set up salvage:
+```json
+"chancePerLevel": 0.0,
+"levelReq": {},
+"xpPerItem": {},
+"salvageMax": 1,
+"baseChance": 0.0,
+"maxChance": 1.0
+```
 
 ## "vein_data":{}
