@@ -47,4 +47,78 @@ These setting determine what xp is given for this item for specific events.  The
 ```
 In this example if we craft the item we will get 100 crafting XP and 55 smithing XP.  if we enchant the item we get 150 magic XP.  if we Smelt the item we get nothing since it is not defined.  The NBT variant uses the same root=>Event structure however, instead of skills and experience there is an entirely different structure.  You can read about that structure [HERE](https://github.com/Caltinor/PMMO-and-NBT-Compat/wiki/Config-Structure-Overview)
 
+### Valid Event Types For Items
+```
+ANVIL_REPAIR (when this is the output item)
+BLOCK_PLACE (if this is a block item, the xp for placing the block)
+BREW (as brew ingredient, output does not matter)
+CONSUME (if eaten/drank)
+CRAFT (when this is the output itemm)
+ENCHANT (when enchants are added to this item)
+FISH (when this is the item obtained from fishing)
+SMELT (when this is the item being smelted/cooked, NOT the output)
+ACTIVATE_ITEM (if this item has a right-click action, when that is activated)
+```
+
 ## "requirements":{} and "nbt_requirements":{}
+These settings determine whether an item is permitted to perform a particular function/action.  These two settings are mutually exclusive.  If you have them both it won't crash anything, but the NBT setting will always supersede the regular one.  An example default implementation for "requirements" looks as follows:
+```json
+"requirements": {
+  "TOOL": {
+    "mining": 10,
+    "excavation": 5
+  },
+  "WEAPON": {
+    "combat": 10
+  }
+}
+```
+In this example the player must have 10 mining levels and 5 excavation levels to use this item as a tool.  They must have 10 combat levels to use this item as a weapon, and if the item has a right click action, there is no requirement.  The NBT variant uses the same root=>ReqType structure however, instead of skills and levels there is an entirely different structure.  You can read about that structure [HERE](https://github.com/Caltinor/PMMO-and-NBT-Compat/wiki/Config-Structure-Overview)
+
+### Valid Req Types for Items
+```
+WEAR (for placing in armor slots, curio slots, or either hand)
+TOOL (for use breaking blocks)
+WEAPON (for use harming entities)
+USE (the ability to right-click this item)
+PLACE (if this is a block item, the ability to place it)
+BREAK (if this is a block item, the ability to break it)
+INTERACT (the ability to use this item on blocks/entities. eg gold on piglins)
+```
+
+## "bonuses":{} and "nbt_bonuses":{}
+These settings determine what bonuses the item gives when used in the prescribed way.  These two settings are mutually exclusive.  If you have them both it won't crash anything, but the NBT setting will always supersede the regular one.  An example default implementation for "bonuses" looks as follows:
+```json
+"bonuses": {
+  "HELD": {
+    "farming": 1.5,
+    "flying": 0.25
+  },
+  "WORN": {
+    "endurance": 2.0,
+    "mining": 0.5
+  }
+}
+```
+In this example if the player holds the item either hand they get a 50% increase in farming XP and a 75% penalty on flying (reduced to 25% gain if that makes more sense).  If the player is able to put this item into an armor/curio slot they instead get double xp in endurance and half xp in mining.  The value used in this configuration is a raw multiplier of the XP.  Therefore, a value of 1.0 does nothing.  The NBT variant uses the same root=>Type structure however, instead of skills and multipliers there is an entirely different structure.  You can read about that structure [HERE](https://github.com/Caltinor/PMMO-and-NBT-Compat/wiki/Config-Structure-Overview)
+
+### Valid Bonus Types For Items
+```
+HELD  (in either hand)
+WORN  (in an armor/curio slot)
+```
+
+## "negative_effect":{}
+A negative effect is applied when the player holds/wears an item but does not meet the requirements.  The format for this section is the ID of the status effect you want to give to the player.  Modded status effects work as well as vanilla.  the number is the level you want for the status effect.  Zero is the lowest level.  Here is an example configuration:
+```json
+"negative_effect": {
+  "minecraft:slowness": 0,
+  "minecraft:mining_fatigue": 1
+}
+```
+In this example the player will get a continuous slowness 1 and mining fatigue 2 while they hold this item without meeting it's requirement.
+
+## "salvage":{}
+
+
+## "vein_data":{}
