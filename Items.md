@@ -127,16 +127,42 @@ Salvage allows you to define what this item can salvage into if anything.  Salva
   "minecraft:book": {}
 }
 ```
-Before we get into the specific salvage settings, we can see that this item has values for each of the component items, but we don't have to just use recipe items.  I could also put something like a nether_star as an output.  What items salvage into is completely up to you.  Perhaps you think that salvaging a stone pickaxe should give regular stone instead of cobblestone.  That's up to you.
+Before we get into the specific salvage settings, we can see that this item has values for each of the component items, but we don't have to just use recipe items.  I could also put something like a nether_star as an output.  What items salvage into is completely up to you.  Perhaps you think that salvaging a stone pickaxe should give regular stone instead of cobblestone.  That's up to you.  each of this output items is a "salvage entry".
 
 Next we have to define our salvage criteria for each item.  Unlike other settings, all of these settings are mandatory though you may leave some of them empty.  I will give examples of each.  Here is each of the fields needed to set up salvage:
-```json
-"chancePerLevel": 0.0,
-"levelReq": {},
-"xpPerItem": {},
-"salvageMax": 1,
-"baseChance": 0.0,
-"maxChance": 1.0
+```json5
+"chancePerLevel": {}, //a map of skills and decimals corresponding to the increased chance amount per level in that skill
+"levelReq": {}, //a map of skills and levels necessary to unlock this salvage entry
+"xpPerItem": {}, //a map of skills and xp to be awarded if this item is obtained from salvaging
+"salvageMax": 1, //the total number of attempts at obtaining this item
+"baseChance": 0.0, //the chance you get without any skill-based increases
+"maxChance": 1.0 //the max chance you have regardless of skill level
 ```
+Let's look at a more realistic example
+```json
+"minecraft:obsidian": {
+  "chancePerLevel": {
+    "smithing": 0.05,
+    "crafting": 0.01
+  },
+  "levelReq": {
+    "mining": 50
+  },
+  "xpPerItem": {
+    "smithing": 100
+  },
+  "salvageMax": 2,
+  "baseChance": 0.25,
+  "maxChance": 0.5
+}
+```
+this salvage entry will attempt to give us Obsidian twice because of the `salvageMax`.  Our base chance is 0.25 or 25% chance for each try.  but if we have skill in smithing or crafting we get an extra 0.05 and 0.01 per level respectively.  let's assume we are at 100 levels in both. That means we get an extra 5.0 and 1.0 chance respectively giving us a 625% chance.  That means we would get it every time and get both except.... we have a `maxChance` of 0.5 which means that despite our high skill, this item is capped at a 50% chance.  We go to salvage anyways and we get one obsidian.  the first was a success but we didn't get it the second time.  Because we got one we also get 100 xp in smithing.  Had we been lucky and gotten both, we would have gotten 200 xp in smithing.  The last entry that I didn't cover was the level req.  for any of the above to happen I had to have 50 mining.  without that level req, I would never get any obsidian.
+
+repeat these entries for every item you want to give as salvage.
 
 ## "vein_data":{}
+Vein Data lets you give this item vein charge and capacity.  This means that the item can be used to provide the player with charge towards the vein ability.  Items have two settings:
+```json5
+"chargeCap", //the max charge this item provides
+"chargeRate" //the rate at which this item recovers used charge
+```
