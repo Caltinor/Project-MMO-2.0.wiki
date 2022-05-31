@@ -10,7 +10,7 @@ Welcome to the Project-MMO-2.0 wiki!
  - [Configuration](https://github.com/Caltinor/Project-MMO-2.0/wiki/Configuring-PMMO)
    - [Items](https://github.com/Caltinor/Project-MMO-2.0/wiki/Items)
    - [Blocks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Blocks)
-   - Entities
+   - [Entities](https://github.com/Caltinor/Project-MMO-2.0/wiki/Entities)
    - [Dimensions](https://github.com/Caltinor/Project-MMO-2.0/wiki/Dimensions)
    - [Biomes](https://github.com/Caltinor/Project-MMO-2.0/wiki/Biomes)
    - [Enchantments](https://github.com/Caltinor/Project-MMO-2.0/wiki/Enchantments)
