@@ -27,3 +27,22 @@ The color is a hex color in integer form.  if you know your hex color you can ge
 `noAfkPenalty` lets you decide if this skill is exempt from the afk penalty applied by the anti-cheese system.  If set to true, an afk player will not be given reduced XP in this skill if they go afk for too long.
 
 *Note that both fields are required.  the values in the above example are the defaults for white color and regular penalties, which you can drop into your own configs as applicable*
+
+### Skill Groups
+Skill groups are a skill identifier that represents a group of skills.  Skill groups do not show up in the skills list.  they are only used within the configs.  For example, you might want Combat, Archery, and Endurance to be represented as one skill called "fighting_skills".  You could then use this "fighting_skills" in a requirement to say that the total of those 3 skills must equal 100 to use this item.  Here is an example configuration 
+```toml
+[Skills.Entry.fighting_skills]
+    noAfkPenalty = false
+
+    [Skills.Entry.fighting_skills.groupFor]
+        combat = 0.5
+        endurance = 0.3
+        archery = 0.2
+```
+In this example the config shows "fighting_skills" as being 50% combat, 30% endurance and 20% archery.  So if a requirement is set to fighting_skills 100, what displays in-game is combat 50, endurance 30, and archery 20.  
+
+additionally, you can use groups in bonuses and the proportion is divided so.  If fighting_skills is set to 2.0 xp bonus, then combat gets a 50% bonus, endurance 30% and archery 20%.
+
+When experience is earned for a skill group, the experience is divided among all grouped skills according to their proportion.
+
+*Technical Note: You do not need to force your values to add up to 1.  PMMO will scale your values for you.*
