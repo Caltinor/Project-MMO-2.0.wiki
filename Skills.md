@@ -26,7 +26,8 @@ The color is a hex color in integer form.  if you know your hex color you can ge
 
 `noAfkPenalty` lets you decide if this skill is exempt from the afk penalty applied by the anti-cheese system.  If set to true, an afk player will not be given reduced XP in this skill if they go afk for too long.
 
-*Note that both fields are required.  the values in the above example are the defaults for white color and regular penalties, which you can drop into your own configs as applicable*
+### useTotalLevels and displayGroupName
+When using skill groups from the next section, these two properties help configure how the skill group behaves.  if `useTotalLevels = true` the skill group will still use the distributed values for bonuses and xp, but requirements will instead use the sum of all member skills to see if they reach the configured threshold.  For example of req of 100 could be satisfied by 50 lvls of A, 30 lvls of B, and 20 lvls of C.  or any combination adding up to the requirement.  `displayGroupName` is an option that lets the skill group display in tooltips instead of the group members.  For very large groups, this helps keep tooltips smaller, but requires the user know what that group consists of.
 
 ### Skill Groups
 Skill groups are a skill identifier that represents a group of skills.  Skill groups do not show up in the skills list.  they are only used within the configs.  For example, you might want Combat, Archery, and Endurance to be represented as one skill called "fighting_skills".  You could then use this "fighting_skills" in a requirement to say that the total of those 3 skills must equal 100 to use this item.  Here is an example configuration 
