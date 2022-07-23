@@ -1,6 +1,6 @@
 Perks are a highly configurable system that allows users to trigger certain abilities when events happen in PMMO.  While PMMO ships with a number of built in perks, the API allows other mods to add their own, which you can then configure to your liking.
 
-*For Developers go [HERE](https://github.com/Caltinor/Project-MMO-2.0/wiki/)*
+*For Developers go [HERE](https://github.com/Caltinor/Project-MMO-2.0/wiki/Perks-(API))*
 
 ## How do perks work
 When a perk is configured, it will trigger during the specified event after the custom event trigger but before XP is awarded.  This means that perks do not fire if the requirements for an event are not met, and addons can intercept and even change information relevant to perks before they fire.  Lastly perks can also modify XP awards before they are given and change values of events that pmmo has permitted.  
@@ -62,7 +62,7 @@ As noted above, if you want two perks for the same event and skill, you need to 
 ### Event Configuration
 In the above section, we used a generic "EVENT_NAME", but you should be using actual event names.  The full list of event names can be found [HERE](https://github.com/Caltinor/Project-MMO-2.0/wiki/Award-Events#event-configuration).
 
-It is important to know what your perks do, so that you know what events to put them under.  For example, it may not makes sense to use "pmmo:jump_boost" under "BLOCK_BREAK" and have the player hop every time they break a block (as funny as that looks).
+It is important to know what your perks do, so that you know what events to put them under.  For example, it may not make sense to use "pmmo:jump_boost" under "BLOCK_BREAK" and have the player hop every time they break a block (as funny as that looks).
 
 ### PMMO Perks
 These are all of the perks PMMO provides without any addons.  
