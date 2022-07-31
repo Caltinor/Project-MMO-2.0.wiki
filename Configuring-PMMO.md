@@ -2,9 +2,14 @@ Project MMO has two types of configuration files: configs (`.toml`) and data (da
 
 ## Datapacks and JSONS
 Project MMO used to have a folder `config/pmmo/` that contained many json files that could be used to configure PMMO.  Many of the changes in the rework made that impractical and a move was made to shift everything into datapacks.  Below are links to the specific configuration page for each datapack-able element
-- Items
-- Blocks
-- Entities
+
+### Overrides
+Pmmo ships with default settings so that the general user has something to play with out of the box.  You may wish to change these defaults to your liking.  To ensure your setting takes precedence, add the property `"override": true` to your configurations.  This will also apply if you use multiple datapacks and wish to ensure your setting overrides all others.
+
+### Specific Configuration Details
+- [Items](https://github.com/Caltinor/Project-MMO-2.0/wiki/Items)
+- [Blocks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Blocks)
+- [Entities](https://github.com/Caltinor/Project-MMO-2.0/wiki/Entities)
 - [Dimensions](https://github.com/Caltinor/Project-MMO-2.0/wiki/Dimensions)
 - [Enchantments](https://github.com/Caltinor/Project-MMO-2.0/wiki/Enchantments)
 - [Biomes](https://github.com/Caltinor/Project-MMO-2.0/wiki/Biomes)
