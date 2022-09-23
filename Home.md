@@ -20,6 +20,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - AutoValues
    - [Fireworks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Fireworks)
    - [Loot Predicates](https://github.com/Caltinor/Project-MMO-2.0/wiki/Loot-Predicates)
+   - [Treasure](https://github.com/Caltinor/Project-MMO-2.0/wiki/Treasure)
    - [Mob Scaling](https://github.com/Caltinor/Project-MMO-2.0/wiki/Mob-Scaling)
    - [Parties](https://github.com/Caltinor/Project-MMO-2.0/wiki/Parties)
    - [Salvaging](https://github.com/Caltinor/Project-MMO-2.0/wiki/Salvaging)
