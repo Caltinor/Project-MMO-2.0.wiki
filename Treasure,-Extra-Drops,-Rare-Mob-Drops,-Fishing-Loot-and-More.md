@@ -16,3 +16,5 @@ In this example, we have a 25% chance of getting a single apple when loot is dro
 
 ### Conditions
 adding conditions specifies when this treasure is to be attempted.  Minecraft provides many conditions (called "Predicates") that are used for existing loot tables, and you can use those in this section as well.  You can read about thos on [The Minecraft Wiki](https://minecraft.fandom.com/wiki/Predicate).  PMMO also adds 4 conditions as well such as player level requirements, and specific block targets.  You can read about those [HERE](https://github.com/Caltinor/Project-MMO-2.0/wiki/Loot-Predicates)
+
+Conditions work on an "AND" basis unless you use the "alternate" type.  Which means that if you put a player skill and a specific block condition, the player must have the requisite skill AND be breaking the specified block to trigger the treasure chance.
