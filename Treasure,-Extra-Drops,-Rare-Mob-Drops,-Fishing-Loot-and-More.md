@@ -1,0 +1,18 @@
+PMMO 2.0 adds a very simple solution to the previous systems of Treasure, Extra Drops, Rare Mob Drops, and Rare Fish Pool.   Using Forge's "Global Loot Modifier" functionality, pmmo adds an on-chance means of adding an extra drop to any loot drop.
+
+In your datapack, under any namespace, add a folder called `loot_modifiers`.  Within this folder add json files with any name you like (must still conform to [datapack naming rules](https://minecraft.fandom.com/wiki/Resource_location#Legal_characters))
+
+Your file will then have these required components
+```json5
+{
+  "type":"pmmo:treasure", //specifies pmmo's treasure feature
+  "conditions":[], //we'll get to these soon
+  "item":"minecraft:apple" //any item ID from a loaded mod
+  "count": 1 //how many of this item will drop
+  "chance": 0.25 //how likely it is to drop once conditions are met
+}
+```
+In this example, we have a 25% chance of getting a single apple when loot is dropped.  Since we do not have any conditions, this will apply to all loot tables including chests.
+
+### Conditions
+adding conditions specifies when this treasure is to be attempted.  Minecraft provides many conditions (called "Predicates") that are used for existing loot tables, and you can use those in this section as well.  You can read about thos on [The Minecraft Wiki](https://minecraft.fandom.com/wiki/Predicate).  PMMO also adds 4 conditions as well such as player level requirements, and specific block targets.  You can read about those [HERE](https://github.com/Caltinor/Project-MMO-2.0/wiki/Loot-Predicates)
