@@ -8,16 +8,14 @@ You can unmark a block by marking it again, or by marking a different block.  a 
 When a marked block is looked at by the player, the veinable blocks will show a purple outline around each block that will be veined.
 
 ## Equipped Items and Vein Charge/Capacity
-When an item is worn as an armor or curio, if it has vein attributes, it will add to the player's current vein ability.  Items held in the offhand or mainhand also contribute.  Items with vein attributes have three attributes:
+When an item is worn as an armor or curio, if it has vein attributes, it will add to the player's current vein ability.  Items held in the offhand or mainhand also contribute.  Items with vein attributes have two attributes:
 - Vein Capacity: The maximum charge this item can provide
 - Vein Charge Rate: The rate this item recovers charge after use
-- Vein Charge: The current charge of this item
 
-A player's vein ability is determined by the total charge of all equipped items.  Using this, the player can swap items to change or replenish charge using fresh/new items.
+A player's vein ability is determined by how much charge they have when breaking a block.  The player's charge regenerates based on the charge rate of the items up to the capacity added from all items.  Using this, the player can swap items to change charge rate and/or the max capacity.
 
-Only equipped items contribute to the vein ability, however all items in the player's inventory will recharge.  using this, it is possible to have multiple sets of vein items that you switch between as they passively charge up.
+If a player has more charge than the items equipped allow, the player is "overcharged".  the player will not gain any more charge until they use the excess charge, or re-equip an item that has a large charge capacity.  Overcharge is still considered charge and can be used like regular charge.
 
 ## Block Consumption
 When blocks are broken they consume vein charge per block based on their configured consume amount.  If a block does not have a manual configuration, it uses the consume amount set in pmmo-server.toml.  You can also set the consume amount in the block's datapack json, which will override this setting.  for example, if the setting in pmmo-server.toml is set to 4, and you have 100 charge, a default block vein would break 25 blocks.  If that same block had a configured setting of 2, veining would break 50 blocks.
 
-When a vein mine is initiated, the vein charge is drained from items with charge one at a time until there is no more charge or blocks remaining, whichever comes first.  The order of vein draining is: mainhand => offhand => helmet => chestplate => leggings => boots => curios.
