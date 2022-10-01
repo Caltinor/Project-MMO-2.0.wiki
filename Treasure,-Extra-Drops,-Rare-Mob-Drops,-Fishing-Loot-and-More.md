@@ -5,7 +5,7 @@ In your datapack, under any namespace, add a folder called `loot_modifiers`.  Wi
 Your file will then have these required components
 ```json5
 {
-  "type":"pmmo:treasure", //specifies pmmo's treasure feature
+  "type":"pmmo:treasure", //specifies pmmo's treasure feature.  use "pmmo:rare_drop" for non-blocks
   "conditions":[], //we'll get to these soon
   "item":"minecraft:apple" //any item ID from a loaded mod
   "count": 1 //how many of this item will drop
