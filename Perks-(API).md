@@ -12,6 +12,7 @@ A simplified example would be
 ```java
 public static final TriFunction<Player, CompoundTag, Integer, CompoundTag> EXAMPLE_PERK = (player, dataIn, level) -> {
     player.sendMessage(new TextComponent("My custom perk was activated!"), player.getUUID());
+    return new CompoundTag();
 };
 ```
 
