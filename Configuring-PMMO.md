@@ -13,6 +13,9 @@ To save yourself time, pmmo provides a command to create a datapack for you.  `/
 
 This command generates a lot of data.  For certain computers and network connections, this extra large pack with empty data can impact performance.  by deleting files you are not using, this is mitigated.  Remember, you can always rerun the command to regenerate files you delete.  
 
+### Command options
+`/pmmo genData` comes with two optional parameters: `withOverrides` and `disabler`.  The former will add a line to your files that makes each one an override of any lesser packs.  the latter creates an extra datapack which disables PMMO's default data.
+
 ### Specific Configuration Details
 - [Items](https://github.com/Caltinor/Project-MMO-2.0/wiki/Items)
 - [Blocks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Blocks)
