@@ -102,75 +102,91 @@ set anvilHandlingEnabled to false in config
 Absolutely!
 Press P (by default) to open up the GUI, and then go to Settings -> GUI
 
-How do I modify/add/remove items/biomes/mobs affected by PMMO?
+## How do I modify/add/remove items/biomes/mobs affected by PMMO?
+<u>For Legacy</u><br>
 Go to /config/pmmo/, and modify/add/remove values!
 
-Is there a way to take out All the items from a mod into a addData or Json format so that I wouldn’t have to do them all manually?
+<u>For Rework</u><br>
+Datapacks control configurations.  read about it on the [WIKI](https://github.com/Caltinor/Project-MMO-2.0/wiki/Configuring-PMMO).
+
+## Is there a way to take out All the items from a mod into a addData or Json format so that I wouldn’t have to do them all manually?
+<u>For Legacy</u><br>
 Yes, do the command /pmmo debug searchRegistry items [search term, such as minecraft:]
 and then check your console (or /logs/latest.log) for the output! It comes in 3 formats, text, Json, and Json Builder
 
-Can you port Project MMO to Fabric?
-I now offer a Patreon goal to port Project MMO to Fabric. Do not get your hopes up, however, as the goal is intentionally high, due to how Big Project MMO has gotten, and the fact that I do not use Fabric, nor intend to.
+<u>For Rework</u><br>
+run `/pmmo genData` which will create a datapack under `minecraft/saves/<your world>/datapacks/generated_data`
 
-I don’t want to loose xp upon death, what can I do?
-Go to /config/pmmo-common.toml, change deathXpPenaltyMultiplier, 0 = no xp lost
+## Can you port Project MMO to Fabric?
+PMMO will not be ported to fabric, ever. However, should a suitable event library be developed for Quilt, a port to quilt will be considered.
 
-I want to loose all levels upon death, because I feel confident to not die, or any other reason
+## I don’t want to loose xp upon death, what can I do?
+change deathXpPenaltyMultiplier, 0 = no xp lost in the config.
+
+## I want to loose all levels upon death, because I feel confident to not die, or any other reason
+<u>For Legacy</u><br>
 Go to /config/pmmo-common.toml (or from inside GUI), wipeAllSkillsUponDeathPermanently
 
-How do I add crops/ores/logs to have an extra chance?
+<u>For Rework</u><br>
+Go to pmmo-server.toml under [Levels] and set `"Loss on death" = 1.0` and `"Lose Levels On Death" = true`
+
+## How do I add crops/ores/logs to have an extra chance?
+<u>For Legacy</u><br>
 In the json config, you must enter not the seed, not the dropped item, but the block that will drop the items itself, for example: If you want to add a chance for Carrots, minecraft:carrot is incorrect. If you look at the right side of the F3 screen while looking at a carrots plant, it says “minecraft:carrots”, which IS correct, because that is the block that drops them. Same for ores, it must be the ore, not let’s say a diamond.
 
-I'm not gaining xp
+<u>For Rework</u><br>
+You will need to add to your datapack a Global Loot Modifier.  You can read about them [HERE](https://github.com/Caltinor/Project-MMO-2.0/wiki/Treasure,-Extra-Drops,-Rare-Mob-Drops,-Fishing-Loot-and-More)
+
+## I'm not gaining xp *(Legacy Only)*
 Are you in survival mode? If not, does your server have pmmo installed? If both of those are true, please report in #issues-n-bug-reports 
 
-
-
-I don't like a certain thing about this mod
+## I don't like a certain thing about this mod
 Check out the config files, you'd be surprised how many things you can change.
-Still don't like something? Let me know in #ideas-n-suggestions!
-Visual representation of Config: https://harmonised7.github.io/Config.html
+Still don't like something? Let us know in [Discord](https://discord.gg/5NVNkNB) or [Submit an Issue](https://github.com/Caltinor/Project-MMO-2.0/issues/new/choose)
 
-Are you still going to update 1.12?
-Nope, only bug fixes, if they're major enough. 
+## Are you still going to update 1.12?
+No. 1.12 is no longer supported.
 
-will you do X?
-If I like X, which I probably do, I will do it eventually, however, please bare in mind that I am attending University full time, and I will only be less available within the next 3 or 4 years.
+## will you do X?
+It depends.  In most cases, an idea which has apparent use to a wide audience and falls within the design scope of Project MMO will get implemented.  All Ideas must be submitted as issues on GitHub.  They will then be added to the [Development Tracker](https://github.com/Caltinor/Project-MMO-2.0/projects/1) to be scheduled for implementation.  If an idea is too niche, or robust though, it may be initially rejected.  However, if enough support for a niche or robust idea is mustered, I will take that as proof that the audience is wide enough to justify the implementation.
 
-However*2, this definately does not mean that I am abandoning this mod by any means, this mod is a great hobby, and something I love dearly.
+## How do I add Ore/Log/Plant extra chance?
+See the above section on extra chance.
 
-Edit: yup, Uni + work is quite the time consuming combination that I am currently in!
-
-How do I add Ore/Log/Plant extra chance?
-Same place as level requirements, and same idea. `ore`, `log`, `plant`.
-Ore, Log, and Plant are dependant on Mining, Woodcutting, and Farming, respectively.
-
-How do I add xp rewards for breaking blocks?
+## How do I add xp rewards for breaking blocks?
+<u>For Legacy</u><br>
 Same place as level requirements and extra chances, but this time it's `xp_value_break`
 Any amount of skills are accepted, in same way as level requirements.
 
-Are there any tools to help me out with building a config? (For many entries, or just to prevent screwing up in general)
+<u>For Rework</u><br>
+For an in depth explanation, go [HERE](https://github.com/Caltinor/Project-MMO-2.0/wiki/Blocks#xp_values-and-nbt_xp_values).  In short though, any block json in the datapack needs only to add `"xp_values":{"BLOCK_BREAK":{"skill": 50}}` (where "50" is the xp you want to award in "skill")
+
+## Are there any tools to help me out with building a config? (For many entries, or just to prevent screwing up in general) *(Legacy Only)*
 Yes, type “.m pmmotools” in the Project MMO Discord Server (where you likely found this document)
 There are several tools
 one lets you build the config (Feel free to contact me, Harmonised, for the up to date version if you want to change all the current vanilla values all in one go)
 Highly recommend checking out ".m pmmodata" command also
 
-Are Forge Tags supported?
+## Are Forge Tags supported?
+<u>For Legacy</u><br>
 Only in 1.16 and above, they are marked with a # before the tag, such as #minecraft:ice
 
-How do I level up building faster?
+<u>For Rework</u><br>
+No.  Data loads before tags are loaded, so there is no way, currently, to configure using standard tags.  The closest thing is the "isTagFor" property in files.
+
+## How do I level up building faster?
 Building xp depends on the block Hardness.
 Higher Hardness value means more xp for placing the block.
 Obsidian is the highest hardness value Vanilla block.
 Enable Advanced Tooltips to see the Hardness value of the block by hovering over it inside an inventory. F3+H enables it. 
 
-How do I up any skill faster in general? 
+## How do I up any skill faster in general? 
 By default, - Nether provides xp bonuses to Combat and Endurance.
 -Certain items give xp bonuses, such as leather, chainmail, gold armor/weapons, ender star, heart of sea.
 -The more damage you deal, the faster you train Combat.
 -The more damage you take, the faster you train Endurance.
 -The more you break the relevant to the skill blocks (example: Stone/Ore for Mining), the more xp you get in that skill.
 
-How do I level up a skill, such as Magic or Fame?
+## How do I level up a skill, such as Magic or Fame?
 Some skills, like Magic, are unused by default and are included in Project MMO for modpack developers to use in their modpacks. For information on how to gain experience in these skills, you should ask the developer of the modpack you are playing.
-Additionally, magic can be gained from any weapon that appears Melee, but causes damage from long distance, and weapons marked as magicWeapon in item_specific.json
+Additionally, magic can be gained from any weapon that appears Melee, but causes damage from long distance, and weapons marked as magicWeapon in item_specific.json (Legacy Only)
