@@ -6,6 +6,13 @@ Project MMO used to have a folder `config/pmmo/` that contained many json files 
 ### Overrides
 Pmmo ships with default settings so that the general user has something to play with out of the box.  You may wish to change these defaults to your liking.  To ensure your setting takes precedence, add the property `"override": true` to your configurations.  This will also apply if you use multiple datapacks and wish to ensure your setting overrides all others.
 
+### Getting Started
+To save yourself time, pmmo provides a command to create a datapack for you.  `/pmmo genData` will create a datapack called "generated_data" in the datapacks folder for that world.  This pack will include files for every mod installed and all of their items, blocks, entities, dimensions, biomes, and enchantments.  You can rerun this command at any point to have additional mods' data included or to restore files you may have deleted.  This will not override current files.
+
+***Note: Delete files you have not edited***
+
+This command generates a lot of data.  For certain computers and network connections, this extra large pack with empty data can impact performance.  by deleting files you are not using, this is mitigated.  Remember, you can always rerun the command to regenerate files you delete.  
+
 ### Specific Configuration Details
 - [Items](https://github.com/Caltinor/Project-MMO-2.0/wiki/Items)
 - [Blocks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Blocks)
