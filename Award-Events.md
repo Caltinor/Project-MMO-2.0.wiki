@@ -159,7 +159,7 @@ Event names are used to both define when XP is awarded but also may be gated by 
 
 - **SHIELD_BLOCK:** earn xp when damage is successfully blocked by your shield
   - **Requirements:** `WEAPON`(item)
-  - **Xp Awarded:** from shield item config
+  - **Xp Awarded:** from entity item config
 
 - **SKILL_UP:** whenever a player's level increases.  this is not used to award XP but is used by Perks.
 
