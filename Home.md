@@ -14,6 +14,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - [Dimensions](https://github.com/Caltinor/Project-MMO-2.0/wiki/Dimensions)
    - [Biomes](https://github.com/Caltinor/Project-MMO-2.0/wiki/Biomes)
    - [Enchantments](https://github.com/Caltinor/Project-MMO-2.0/wiki/Enchantments)
+   - [Effects](https://github.com/Caltinor/Project-MMO-2.0/wiki/Effects)
    - [Players](https://github.com/Caltinor/Project-MMO-2.0/wiki/Players)
  - Supplementary Features
    - [Anti-Cheese](https://github.com/Caltinor/Project-MMO-2.0/wiki/Anti-Cheese)
