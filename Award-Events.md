@@ -23,6 +23,10 @@ Event names are used to both define when XP is awarded but also may be gated by 
   - **Requirements:** None
   - **Xp Awarded:** from ServerConfig
 
+- **EFFECT:** when the player has any active potion effects
+  - **Requirements:** None
+  - **Xp Awarded:** from effect config
+
 - **BREED:** when animals are bred to make a baby animal
   - **Requirements:** `BREED`(entity)
   - **Xp Awarded:** from entity config
