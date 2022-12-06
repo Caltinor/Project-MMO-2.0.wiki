@@ -4,17 +4,11 @@ Enchantments are placed under the `data/namespace/pmmo/enchantments/` folder of 
 example `data/minecraft/pmmo/enchantments/unbreaking.json`
 ```json5
 {
-  "1": { //the level of the enchantment that the following skills apply to.
-    "mining": 10,
-    "smithing": 5
-  },
-  "2": {
-    "mining": 20,
-    "magic": 5
-  },
-  "3":{
-    "magic": 40
-  }
+  "levels": [ //the level of the enchantment corresponds to its order in the list
+      {"mining": 10, "smithing": 5}, //lvl 1 enchantment
+      {"mining": 20, "magic": 5},    //lvl 2 enchantment
+      {"magic": 40}                  //lvl 3 enchantment
+  ]
 }
 ```
 In this example the unbreaking enchantment requires 10 levels in mining and 5 levels in smithing to use.  Level 2 unbreaking requires 20 levels in mining and 5 levels in magic.  Level 3 Unbreaking requires 40 levels in magic.
