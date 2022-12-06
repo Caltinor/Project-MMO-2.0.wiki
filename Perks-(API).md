@@ -1,5 +1,7 @@
 Perks are an extensible feature of Project MMMO that allows other mods and addons to register custom behavior that players can then configure.
 
+***NOTE: This is undergoing a major revision in 1.20***
+
 ### A Basic implementation
 At its core, a perk is just a `org.apache.commons.lang3.function.TriFunction` that executes under a specific condition.  The function is provided:
 - A `net.minecraft.world.entity.player.Player` for which the perk applies
