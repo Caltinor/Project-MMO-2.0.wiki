@@ -26,6 +26,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - [Parties](https://github.com/Caltinor/Project-MMO-2.0/wiki/Parties)
    - [Salvaging](https://github.com/Caltinor/Project-MMO-2.0/wiki/Salvaging)
    - [Vein Mining](https://github.com/Caltinor/Project-MMO-2.0/wiki/Vein-Mining)
+   - [Logging](https://github.com/Caltinor/Project-MMO-2.0/wiki/Logging)
 ## API
  - [Requirement, Xp Gain, and Bonus Overrides](https://github.com/Caltinor/Project-MMO-2.0/wiki/Requirement,-Xp-Gain,-and-Bonus-Overrides)
  - [Perks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Perks-(API))
