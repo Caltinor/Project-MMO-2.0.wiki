@@ -101,3 +101,13 @@ night vision from potions*
    - "per_level" how strong the regen effect shold be for every level of the skill
    - "duration" how long the regen should last
    - "cooldown" time between when this perk should actually apply in miliseconds.
+ - pmmo:effect
+   - gives the player an effect for a specific time
+   - "per_level" sets duration of the effect times the skill level
+   - "modifier" sets the potion strength
+   - "ambient" if true makes the particles hidden
+   - "visible" if false makes the effect not show in the inventory screen
+ - pmmo:command
+   - runs the specified command or function when triggered
+   - "command" a string containing the command to be run
+   - "function" the ID of the function to be run.  mutually exclusive to command and always takes precedence.
