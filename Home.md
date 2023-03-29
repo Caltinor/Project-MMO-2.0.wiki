@@ -20,6 +20,7 @@ Welcome to the Project-MMO-2.0 wiki!
    - [Anti-Cheese](https://github.com/Caltinor/Project-MMO-2.0/wiki/Anti-Cheese)
    - AutoValues
    - [Fireworks](https://github.com/Caltinor/Project-MMO-2.0/wiki/Fireworks)
+   - [Advancement Triggers](https://github.com/Caltinor/Project-MMO-2.0/wiki/Advancement-Triggers)
    - [Loot Predicates](https://github.com/Caltinor/Project-MMO-2.0/wiki/Loot-Predicates)
    - [Treasure](https://github.com/Caltinor/Project-MMO-2.0/wiki/Treasure,-Extra-Drops,-Rare-Mob-Drops,-Fishing-Loot-and-More)
    - [Mob Scaling](https://github.com/Caltinor/Project-MMO-2.0/wiki/Mob-Scaling)
