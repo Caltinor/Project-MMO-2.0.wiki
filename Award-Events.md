@@ -3,21 +3,12 @@ Award Events are all the different gameplay actions that PMMO watches for and pr
 ## Event Configuration 
 Event names are used to both define when XP is awarded but also may be gated by requirements.  For more information on requirements, see [HERE](https://github.com/Caltinor/Project-MMO-2.0/wiki/Gameplay-Gating).  For this page they are just listed for information. The below list will provide the name of the requirement followed by which of item/block/entity is being checked.
 
-- **ANVIL_REPAIR:** When an Item is repaired in an anvil
-  - **Requirements:** None
-  - **Xp Awarded:** from repaired item config.
-
-- **BLOCK_BREAK:** When a block is actually broken (not when it is in the process of being broken)
-  - **Requirements:** `BREAK`(block)
-  - **Xp Awarded:** from block config.
-
-- **BREAK_SPEED:** Controls how fast a block can be broken and also checks requirements in advance of the block being broken
-  - **Requirements:** `TOOL`(item) and `BLOCK`(block)
-  - **Xp Awarded:** None
-
-- **BLOCK_PLACE:** When a block is placed in the world
-  - **Requirements:** `PLACE`(block)
-  - **Xp Awarded:** from block config
+|Event Key|Description|Requirements|Xp Awarded|
+|:---:|:---:|:---:|:---:|
+|**ANVIL_REPAIR**|When an Item is repaired in an anvil|None|From item config.|
+|**BLOCK_BREAK**|When a block is actually broken (not when it is in the process of being broken)|`BREAK`(block)|from block config.|
+|**BREAK_SPEED**|Controls how fast a block can be broken and also checks requirements in advance of the block being broken|`TOOL`(item) and `BLOCK`(block)|None|
+|**BLOCK_PLACE**|When a block is placed in the world|`PLACE`(block)|from block config|
 
 - **BREATH_CHANGE:** when the player's breath increases or decreases
   - **Requirements:** None
