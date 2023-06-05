@@ -1,6 +1,6 @@
 For those familiar with PMMO's features called "extra chance", "rare mob drops", "rare fish loot", and "treasure", This section covers how PMMO 2.0 implements those same features.  Instead of individual configs, you now have 4 new PMMO-related conditions you can use in loot tables and Global Loot Modifiers to define drops.  These conditions let you set specific any source of loot (entities, blocks, chests) to be conditional on a player's skill.  The most basic conditions are `pmmo:skill_level` and `pmmo:skill_level_kill`.  The latter works for kills, while the former works on everything else, including chest loot.  That's right, you can make chests give different loot based on a player's skills.  the format for this condition in the loot table is:
 ```json5
-{"type":"pmmo:skill_level",
+{"condition":"pmmo:skill_level",
  "skill":"skillname",  //required
  "level_min": 10,      //optional
  "level_max": 20       //optional
@@ -10,7 +10,7 @@ For those familiar with PMMO's features called "extra chance", "rare mob drops",
 
 The third condition is `pmmo:highest_skill` which returns true only if the target skill is the highest of those it's compared to.
 ```json5
-{"type":"pmmo:highest_skill",
+{"condition":"pmmo:highest_skill",
  "target_skill":"skillname",
  "comparable_skills": ["skill1", "skill2"]
 }
@@ -19,13 +19,13 @@ All keys are required.  The comparable skills are those that the target skill is
 
 the forth condition is `pmmo:valid_block` which checks if the block broken is the correct one.  
 ```json5
-{"type":"pmmo:valid_block",
+{"condition":"pmmo:valid_block",
  "tag":"forge:stone"
 }
 ```
 or 
 ```json5
-{"type":"pmmo:valid_block",
+{"condition":"pmmo:valid_block",
  "block":"minecraft:stone"
 }
 ```
