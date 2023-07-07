@@ -14,7 +14,18 @@ To save yourself time, pmmo provides a command to create a datapack for you.  `/
 This command generates a lot of data.  For certain computers and network connections, this extra large pack with empty data can impact performance.  by deleting files you are not using, this is mitigated.  Remember, you can always rerun the command to regenerate files you delete.  
 
 ### Command options
-`/pmmo genData` comes with two optional parameters: `withOverrides` and `disabler`.  The former will add a line to your files that makes each one an override of any lesser packs.  the latter creates an extra datapack which disables PMMO's default data.
+`/pmmo genData` is a "builder" style command.  This means you call the command multiple times to set it up and use the "create" command to finalize everything.  Below are the sub-commands and their function
+
+|command|purpose|
+|:---|:---:|
+|`/pmmo genData begin`|resets all settings for a new command sequence|
+|`/pmmo genData withOverrides`|makes all generated files override other datapacks, including the default data|
+|`/pmmo genData withDefaults`|generates all files with their current settings, including any AuotValues|
+|`/pmmo genData simplified`|removes all unused properties (for those familiar with pmmo data)|
+|`/pmmo genData modFilter <modid>`|generates files for only this mod.  may be called multiple times to include additional mods|
+|`/pmmo genData forPlayers <player selector>`|creates player-specific files for the selected players. maybe called multiple times to add multiple selections|
+|`/pmmo genData disabler`|adds a pack filter which disables all default data and that of packs loaded before this pack|
+|`/pmmo genData create`|builds the datapack using the settings you have enabled|
 
 ### Specific Configuration Details
 - [Items](https://github.com/Caltinor/Project-MMO-2.0/wiki/Items)
