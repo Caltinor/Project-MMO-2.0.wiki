@@ -3,9 +3,11 @@ Welcome to the Project-MMO-2.0 wiki!
 ### New Wikis
 The wiki is undergoing a makeover to provide version-specific information.  The links below will take you to the new wikis for that version.  Keep in mind that these are works in progress and if a section does not exist, use the links from lower on this page.
 
-[1.20](https://github.com/Caltinor/Project-MMO-2.0/blob/main/wiki/home.md)
+[1.20.2-1.21](https://github.com/Caltinor/Project-MMO-2.0/blob/main/wiki/home.md)
 
-# PMMO Features
+[1.20.1](https://github.com/Caltinor/Project-MMO-2.0/blob/1-20-1/wiki/home.md)
+
+# PMMO Features 1.18 - 1.19
 ## Core
  - [Experience](https://github.com/Caltinor/Project-MMO-2.0/wiki/Experience)
    - [Award Events](https://github.com/Caltinor/Project-MMO-2.0/wiki/Award-Events)
