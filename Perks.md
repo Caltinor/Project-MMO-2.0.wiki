@@ -69,45 +69,98 @@ In the above section, we used a generic "EVENT_NAME", but you should be using ac
 It is important to know what your perks do, so that you know what events to put them under.  For example, it may not make sense to use "pmmo:jump_boost" under "BLOCK_BREAK" and have the player hop every time they break a block (as funny as that looks).
 
 ### PMMO Perks
-These are all of the perks PMMO provides without any addons.  
+These are all the perks PMMO provides without any addons.  The defaults listed below are the values if you omit the property in your configuration.  By using a property in your `pmmo-Perks.toml`, the default is ignored.
 
- - pmmo:attribute
-   - changes attributes about a player, much like the command does
-   - "attribute" the id of the attribute.  vanilla attributes look like "minecraft:attribute_id".  "attribute_id" can be found [HERE](https://minecraft.fandom.com/wiki/Attribute#Attributes_available_on_all_living_entities)
-   - "max_boost" the highest amount this attribute can reach
-   - "per_level" a multiplier per level of the skill for this attribute to be modified by
- - pmmo:jump_boost
-   - increases the jump height
-   - "per_level" how much boost per level of the skill
-   - "max_boost" the highest jump level permitted
- - pmmo:breath
-   - restores a portion of the health bar after the last breath bubble dissapears
-   - "cooldown" the time between when this perk should apply in miliseconds
-   - "per_level" how much extra breath should the player get per skill level
- - pmmo:fall_save
-   - reduces the damage from a fall by a certain amount
-   - "per_level" how much damage should be saved per level of the skill
- - pmmo:damage_boost
-   - increases damage to attacks.  is duplicative to "pmmo:damage" for melee attacks.  this is the only damage booster for archery, magic, and gunslinging.
-   - "per_level" how much extra damage should be dealt per skill level
-   - "applies_to" a list of item IDs that should get this benefit.
- - pmmo:night_vision
-   - Gives the player night vision
-   - "min_level" the minimum level to trigger this perk
-   -  "duration" how much duration this perk should add when triggered.  this will refresh when the effect starts to run out up to this amount.
-night vision from potions*
- - pmmo:regen
-   - gives the player the regen effect for a specified time.
-   - "per_level" how strong the regen effect shold be for every level of the skill
-   - "duration" how long the regen should last
-   - "cooldown" time between when this perk should actually apply in miliseconds.
- - pmmo:effect
-   - gives the player an effect for a specific time
-   - "per_level" sets duration of the effect times the skill level
-   - "modifier" sets the potion strength
-   - "ambient" if true makes the particles hidden
-   - "visible" if false makes the effect not show in the inventory screen
- - pmmo:command
-   - runs the specified command or function when triggered
-   - "command" a string containing the command to be run
-   - "function" the ID of the function to be run.  mutually exclusive to command and always takes precedence.
+### <u>pmmo:break_speed</u>
+Modifies the break-speed of blocks.  Only works with the `BREAK_SPEED` event.
+
+| property      | default | description                                                  |
+|:--------------|:-------:|:-------------------------------------------------------------|
+| `pickaxe_dig` |    0    | how much faster pickaxes should break blocks per skill level |
+| `axe_dig`     |    0    | how much faster axes should break blocks per skill level     |
+| `shovel_dig`  |    0    | how much faster shovels should break blocks per skill level  |
+| `hoe_dig`     |    0    | how much faster hoes should break blocks per skill level     |
+| `shears_dig`  |    0    | how much faster shears should break blocks per skill level   |
+| `sword_dig`   |    0    | how much faster swords should break blocks per skill level   |             
+
+### <u>pmmo:fireworks</u>
+Shoots a firework into the air above the player.  Only works with the `SKILL_UP` event.
+
+| property | default  | description                                  |
+|:---------|:--------:|:---------------------------------------------|
+| `skill`  | `"none"` | The skill this firework should activate for. |
+
+### <u>pmmo:attribute</u>
+Gives the player an attribute modifier.  This works with modded attributes.  For the full list of vanilla attribute IDs, go [HERE](https://minecraft.wiki/w/Attribute#Attributes)
+
+| property         | default | description                                                                          |
+|:-----------------|:-------:|:-------------------------------------------------------------------------------------|
+| `attribute`      |  none   | The attribute ID being modified                                                      |
+| `max_boost`      |    0    | see above.                                                                           |
+| `per_level`      |    0    | multiplies the player's skill by this value to set the attribute value               |
+
+### <u>pmmo:jump_boost</u>
+Gives the player a vertical boost.  If used with the JUMP event, will add to the jump, otherwise the perk will just launch the player into the air a certain amount.
+
+| property    | default | description                                              |
+|:------------|:-------:|:---------------------------------------------------------|
+| `max_boost` |  0.25   | The maximum height added to the jump                     |
+| `per_level` | 0.0005  | How much jump height each level of the skill contributes |
+
+### <u>pmmo:breath</u>
+Restores a portion of the breath bar after the last breath bubble dissapears
+
+| property    | default | description                                                                     |
+|:------------|:-------:|:--------------------------------------------------------------------------------|
+| `cooldown`  |   600   | How frequent the breath can refresh.  setting to zero will make breath infinite |
+| `per_level` |    1    | The amount of breath restored per level in the skill                            |
+
+### <u>pmmo:damage_boost</u>
+Increases damage to attacks.  This is the only damage booster for archery, magic, and gunslinging.  Note that melee attack boosting should use `pmmo:attribute` and use the vanilla attack damage attribute.
+
+| property         |     default     | description                                                                                                                                                                                                                                                |
+|:-----------------|:---------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `applies_to`     | `["weapon:id"]` | Specifies which weapons will have boosted damage. The default is no weapons                                                                                                                                                                                |
+| `per_level`      |      0.05       | How much per, level in the skill will the damage be boosted by.  Omitting the skill in this perk will result in no damage boosted                                                                                                                          |
+
+### <u>pmmo:effect</u>
+Gives the player an effect for a specific time
+
+| property    | default | description                                                                 |
+|:------------|:-------:|:----------------------------------------------------------------------------|
+| `per_level` |    1    | multiplies the level by this value before multiplying by duration           |
+| `modifier`  |    0    | sets the level of the effect.  all effect levels are +1 than their modifier |
+| `ambient`   |  false  | should an effect's particles be hidden                                      |
+| `visible`   |  true   | should an effect show in the players inventory and hud                      |
+
+### <u>pmmo:command</u>
+Runs the specified command or function when triggered.  Note the Glossary entry for this perk will display the property literally.  It is advised to name your functions something intuitive, if using functions.
+
+| property   | default | description                                                               | Example                                   |
+|:-----------|:-------:|:--------------------------------------------------------------------------|:------------------------------------------|
+| `command`  |  none   | Runs a single command line                                                | `command = "give @s minecraft:diamond 10` |
+| `function` |  none   | Executes a function.  takes precedence over `command` if both are present | `function = "mypack:myfunction"`          |
+
+### <u>pmmo:fall_save</u>
+Reduces the damage from a fall by a certain amount.
+
+| property  |default| description                                          | Example          |
+|:----------|:-----:|:-----------------------------------------------------|:-----------------|
+|`per_level`|0.005  |How much damage should be saved per level of the skill|`per_level = 0.005|
+
+### <u>pmmo:night_vision</u>
+gives the player night vision
+
+| property  |default| description                                          | Example        |
+|:----------|:-----:|:-----------------------------------------------------|:---------------|
+|`min_level`|0      |the minimum level to trigger this perk                |`min_level = 10`|
+|`duration` |0      |How much duration this perk should add when triggered.|`duration = 100`|
+
+### <u>pmmo:regen</u>
+gives the player the regen effect for a specified time.
+
+| property  |default| description                                               | Example        |
+|:----------|:-----:|:----------------------------------------------------------|:---------------|
+|`min_level`|0      |the minimum level to trigger this perk                     |`min_level = 10`|
+|`duration` |0      |How much duration this perk should add when triggered.     |`duration = 100`|
+|`cooldown` |0      |Time between when this perks should activate in miliseconds|`cooldown = 300`|
