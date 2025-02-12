@@ -1,5 +1,7 @@
 Welcome to the Project-MMO-2.0 wiki!
 
+## **We are in the process of migrating to moddedmc.wiki.  Older versions are still here and those that have migrated will link to the new wiki**
+
 ### New Wikis
 The wiki is undergoing a makeover to provide version-specific information.  The links below will take you to the new wikis for that version.  Keep in mind that these are works in progress and if a section does not exist, use the links from lower on this page.
 
