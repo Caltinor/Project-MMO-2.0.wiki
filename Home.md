@@ -5,6 +5,8 @@ Welcome to the Project-MMO-2.0 wiki!
 ### New Wikis
 The wiki is undergoing a makeover to provide version-specific information.  The links below will take you to the new wikis for that version.  
 
+[26.1.0](https://moddedmc.wiki/en/project/pmmo/docs)
+
 [1.21.1](https://moddedmc.wiki/en/project/pmmo/docs)
 
 [1.20.1](https://moddedmc.wiki/en/project/pmmo/1.20.1)
